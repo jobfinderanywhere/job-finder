@@ -1,10 +1,10 @@
 {
- "version": "0.3.2",
- "notes": "A splash screen with a progress bar while Job Finder opens, instead of a blank window.",
+ "version": "0.3.3",
+ "notes": "Matching checks the exact degree a job asks for (level, B.S. or B.A., and field), and reads requirement sections it used to skip.",
  "setup": {
-  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.3.2/Job-Finder-Setup-0.3.2.exe",
-  "sha256": "25576ac60762ec140ada232b1938daf92a99a8db1e6b0d76a4caa36ecd00e27e",
-  "bytes": 14565121
+  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.3.3/Job-Finder-Setup-0.3.3.exe",
+  "sha256": "4e66c02648cb552e5dbfc332a406ac41409a38c5dc03398cb259bccbe4f4bffd",
+  "bytes": 14565611
  },
  "catalog": {
   "version": "2026-12-10",
