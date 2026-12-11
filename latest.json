@@ -1,0 +1,16 @@
+{
+ "version": "0.1.0",
+ "notes": "",
+ "setup": {
+  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.1.0/Job-Finder-Setup-0.1.0.exe",
+  "sha256": "92a1c1a3b457eecb6716c17160ce712c67159830f2bc43398b1a1110a4c7c8aa",
+  "bytes": 14536242
+ },
+ "catalog": {
+  "version": "2026-12-10",
+  "url": "https://raw.githubusercontent.com/jobfinderanywhere/job-finder/main/employers-2026-12-10.json",
+  "sha256": "9dc16aa11dfb645e306970645c3215b7e86e86f63fff8755c6bc805f36a1991e",
+  "bytes": 19153
+ },
+ "submit": "https://docs.google.com/forms/d/e/1FAIpQLScngnNa4kyOFfukYkw9EaeSrn1dWJWVRp30eGmn3boznqjsnQ/viewform?usp=pp_url&entry.454886491={body}"
+}

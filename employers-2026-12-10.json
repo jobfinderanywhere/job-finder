@@ -1,0 +1,872 @@
+{
+ "about": "Employers whose job lists Job Finder can read, with where each one is. Started from the Boston list.",
+ "version": "2026-12-10",
+ "employers": [
+  {
+   "reader": "Workday",
+   "name": "Mass General Brigham",
+   "host": "massgeneralbrigham.wd1.myworkdayjobs.com",
+   "tenant": "massgeneralbrigham",
+   "site": "MGBExternal",
+   "at": "Boston",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Beth Israel Lahey Health",
+   "host": "bilh.wd1.myworkdayjobs.com",
+   "tenant": "bilh",
+   "site": "External",
+   "at": "Boston",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Boston Medical Center",
+   "host": "bmc.wd1.myworkdayjobs.com",
+   "tenant": "bmc",
+   "site": "BMC",
+   "at": "Boston Medical Center",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.3346,
+   "lon": -71.0756,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Tufts Medicine",
+   "host": "tuftsmedicine.wd1.myworkdayjobs.com",
+   "tenant": "tuftsmedicine",
+   "site": "Jobs",
+   "at": "Tufts Medical Center",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.3502,
+   "lon": -71.0633,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Dana-Farber",
+   "host": "danafarber.wd5.myworkdayjobs.com",
+   "tenant": "danafarber",
+   "site": "dana-farber",
+   "at": "Dana-Farber",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.3378,
+   "lon": -71.1084,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Hebrew SeniorLife",
+   "host": "hebrewseniorlife.wd501.myworkdayjobs.com",
+   "tenant": "hebrewseniorlife",
+   "site": "HebrewSeniorLifeCareers",
+   "at": "Hebrew SeniorLife",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.2969,
+   "lon": -71.1325,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "CareerCloud",
+   "name": "Boston Children's Hospital",
+   "company": "8fb8d45a-cbb2-48b9-b438-d16a91fb3bef",
+   "page": "https://jobs.bostonchildrens.org",
+   "at": "Boston Children's Hospital",
+   "lat": 42.3379,
+   "lon": -71.1057,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "CHA",
+   "lat": 42.369,
+   "lon": -71.108,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Harvard",
+   "name": "Harvard University",
+   "sitemap": "https://careers.harvard.edu/vacanciessitemap.xml",
+   "page": "https://careers.harvard.edu",
+   "employer": "Harvard University",
+   "at": "Harvard University",
+   "title_from": "/job/(.+?)-in-[a-z-]+-jid-\\d+",
+   "lat": 42.3768,
+   "lon": -71.1134,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "MIT",
+   "name": "MIT",
+   "sitemap": "https://careers.peopleclick.com/careerscp/client_mit/external/sitemap.xml",
+   "page": "https://careers.peopleclick.com/careerscp/client_mit/external/search.do",
+   "employer": "MIT",
+   "at": "MIT",
+   "lat": 42.3613,
+   "lon": -71.0927,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "SilkRoad",
+   "name": "Boston University",
+   "path": "BU/External",
+   "at": "Boston University",
+   "lat": 42.351,
+   "lon": -71.1159,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Northeastern University",
+   "host": "northeastern.wd1.myworkdayjobs.com",
+   "tenant": "northeastern",
+   "site": "careers",
+   "at": "Northeastern University",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.3398,
+   "lon": -71.0897,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Jibe",
+   "name": "Tufts University",
+   "host": "jobs.tufts.edu",
+   "at": "Tufts University",
+   "keep_employer": false,
+   "lat": 42.4103,
+   "lon": -71.1197,
+   "town": "Medford, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Brandeis University",
+   "host": "brandeis.wd5.myworkdayjobs.com",
+   "tenant": "brandeis",
+   "site": "Jobs",
+   "at": "Brandeis",
+   "searches": [
+    "@all"
+   ],
+   "lat": 42.3661,
+   "lon": -71.2549,
+   "town": "Waltham, MA"
+  },
+  {
+   "reader": "PageUp",
+   "name": "UMass Boston",
+   "base": "https://employmentopportunities.umb.edu",
+   "at": "UMass Boston",
+   "lat": 42.3141,
+   "lon": -71.0468,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "SitemapPages",
+   "name": "Vinfen",
+   "sitemap": "https://careers-vinfen.icims.com/sitemap.xml",
+   "page": "https://careers-vinfen.icims.com/jobs/search",
+   "employer": "Vinfen",
+   "want": "/jobs/\\d+/",
+   "title_from": "/jobs/\\d+/([^/]+)/",
+   "frame": "?in_iframe=1",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "ADP",
+   "name": "North Suffolk Community Services",
+   "cid": "9276b6bb-5d38-4e0f-8e04-0c97c47f717e",
+   "ccid": "19000101_000001",
+   "at": "Chelsea",
+   "all_mental_health": true,
+   "lat": 42.3918,
+   "lon": -71.0328,
+   "town": "Chelsea, MA"
+  },
+  {
+   "reader": "ADP",
+   "name": "Bridge Over Troubled Waters",
+   "cid": "de243dd1-3d2c-4e75-99e6-fb371aca07b5",
+   "ccid": "9200708066482_2",
+   "at": "Bridge Over Troubled Waters",
+   "all_mental_health": true,
+   "lat": 42.355,
+   "lon": -71.0628,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "ADP",
+   "name": "Children's Services of Roxbury",
+   "cid": "8182b915-7619-4d07-825f-64db225b666a",
+   "ccid": "19000101_000001",
+   "at": "Roxbury",
+   "all_mental_health": true,
+   "lat": 42.3295,
+   "lon": -71.084,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "SilkRoad",
+   "name": "Riverside Community Care",
+   "path": "RiversideCC/Careers",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Eliot Community Human Services",
+   "token": "eliotcommunityhumanservices",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Paylocity",
+   "name": "Pine Street Inn",
+   "guid": "19eda309-d377-4ffb-b5cb-995c2b62e6fe",
+   "at": "Pine Street Inn",
+   "lat": 42.343,
+   "lon": -71.0649,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Paylocity",
+   "name": "Fenway Health",
+   "guid": "3cd0d054-df5c-4c0f-8172-fbc9ac308139",
+   "at": "Fenway Health",
+   "lat": 42.3443,
+   "lon": -71.0987,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Paylocity",
+   "name": "Victory Programs",
+   "guid": "acb5a083-4dc0-4668-b566-2fbf365dae0f",
+   "at": "Boston",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Paylocity",
+   "name": "Boston Area Rape Crisis Center",
+   "guid": "d8435ab4-cc87-4c75-b01a-907080b9d9f1",
+   "at": "Cambridge",
+   "all_mental_health": true,
+   "lat": 42.369,
+   "lon": -71.108,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "ApplicantPro",
+   "name": "Samaritans",
+   "host": "samaritanshope.applicantpro.com",
+   "board": 15370,
+   "at": "Boston",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Jibe",
+   "name": "Arbour Health System",
+   "host": "uhs.jibeapply.com",
+   "query": "&location=Boston%2C%20MA&stretch=25&stretchUnit=MILES",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Jibe",
+   "name": "Walden & Monte Nido",
+   "host": "careers.montenidoaffiliates.com",
+   "query": "&location=Boston%2C%20MA&stretch=25&stretchUnit=MILES",
+   "all_mental_health": true,
+   "under": "careershome/",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Cortica (autism care)",
+   "token": "cortica",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Bierman Autism Centers",
+   "token": "biermanautismcenters",
+   "all_mental_health": true,
+   "towns": [
+    "Boston",
+    "Brighton",
+    "Cambridge",
+    "Medford",
+    "Needham",
+    "Newton",
+    "Quincy",
+    "Somerville",
+    "Waltham",
+    "Watertown"
+   ],
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "InStride Health",
+   "token": "instridehealth",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "LinkedPages",
+   "name": "Asian Task Force Against Domestic Violence",
+   "page": "https://www.atask.org/get-involved/employment/",
+   "links": "https://www\\.atask\\.org/job/[^\\\"]+",
+   "employer": "Asian Task Force Against Domestic Violence",
+   "at": "Boston",
+   "all_mental_health": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "HarvardPsychList",
+   "lat": 42.369,
+   "lon": -71.108,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Whitehead Institute",
+   "host": "wibr.wd1.myworkdayjobs.com",
+   "tenant": "wibr",
+   "site": "WIBR-Careers",
+   "at": "Whitehead Institute",
+   "searches": [
+    ""
+   ],
+   "category": "bio",
+   "lat": 42.3627,
+   "lon": -71.0892,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Howard Hughes Medical Institute",
+   "host": "hhmi.wd1.myworkdayjobs.com",
+   "tenant": "hhmi",
+   "site": "External",
+   "at": "Boston",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Moderna",
+   "host": "modernatx.wd1.myworkdayjobs.com",
+   "tenant": "modernatx",
+   "site": "M_tx",
+   "at": "Moderna",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3667,
+   "lon": -71.0884,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Vertex",
+   "host": "vrtx.wd501.myworkdayjobs.com",
+   "tenant": "vrtx",
+   "site": "Vertex_Careers",
+   "at": "Seaport, Boston",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3519,
+   "lon": -71.0446,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Biogen",
+   "host": "biibhr.wd3.myworkdayjobs.com",
+   "tenant": "biibhr",
+   "site": "external",
+   "at": "Biogen",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3661,
+   "lon": -71.0849,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Pfizer",
+   "host": "pfizer.wd1.myworkdayjobs.com",
+   "tenant": "pfizer",
+   "site": "PfizerCareers",
+   "at": "Pfizer",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3618,
+   "lon": -71.0941,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Sanofi",
+   "host": "sanofi.wd3.myworkdayjobs.com",
+   "tenant": "sanofi",
+   "site": "SanofiCareers",
+   "at": "Sanofi",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3729,
+   "lon": -71.0757,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Bristol Myers Squibb",
+   "host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
+   "tenant": "bristolmyerssquibb",
+   "site": "BMS",
+   "at": "Cambridge Crossing",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3712,
+   "lon": -71.0756,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "AstraZeneca",
+   "host": "astrazeneca.wd3.myworkdayjobs.com",
+   "tenant": "astrazeneca",
+   "site": "Careers",
+   "at": "AstraZeneca",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3661,
+   "lon": -71.0859,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Amgen",
+   "host": "amgen.wd1.myworkdayjobs.com",
+   "tenant": "amgen",
+   "site": "Careers",
+   "at": "Amgen",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3664,
+   "lon": -71.088,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "GSK",
+   "host": "gsk.wd5.myworkdayjobs.com",
+   "tenant": "gsk",
+   "site": "GSKCareers",
+   "at": "Cambridge",
+   "category": "bio",
+   "near": true,
+   "lat": 42.369,
+   "lon": -71.108,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Thermo Fisher",
+   "host": "thermofisher.wd5.myworkdayjobs.com",
+   "tenant": "thermofisher",
+   "site": "ThermoFisherCareers",
+   "at": "Boston",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Labcorp",
+   "host": "labcorp.wd1.myworkdayjobs.com",
+   "tenant": "labcorp",
+   "site": "External",
+   "at": "Boston",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "IQVIA",
+   "host": "iqvia.wd1.myworkdayjobs.com",
+   "tenant": "iqvia",
+   "site": "IQVIA",
+   "at": "Boston",
+   "category": "bio",
+   "near": true,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "CareerCloud",
+   "name": "Charles River Laboratories",
+   "company": "742e4682-a78b-4297-870d-111f93756612",
+   "page": "https://jobs.criver.com",
+   "at": "Cambridge",
+   "category": "bio",
+   "lat": 42.369,
+   "lon": -71.108,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Ginkgo Bioworks",
+   "token": "ginkgobioworks",
+   "at": "Seaport, Boston",
+   "category": "bio",
+   "lat": 42.3519,
+   "lon": -71.0446,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Lila Sciences",
+   "token": "lilasciences",
+   "at": "Kendall Square, Cambridge",
+   "category": "bio",
+   "lat": 42.3629,
+   "lon": -71.0862,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Generate Biomedicines",
+   "token": "generatebiomedicines",
+   "at": "Somerville",
+   "category": "bio",
+   "lat": 42.3876,
+   "lon": -71.0995,
+   "town": "Somerville, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Tessera Therapeutics",
+   "token": "tesseratherapeutics",
+   "at": "Somerville",
+   "category": "bio",
+   "lat": 42.3876,
+   "lon": -71.0995,
+   "town": "Somerville, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Beam Therapeutics",
+   "token": "beamtherapeutics",
+   "at": "Kendall Square, Cambridge",
+   "category": "bio",
+   "lat": 42.3629,
+   "lon": -71.0862,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Relay Therapeutics",
+   "token": "relaytherapeutics",
+   "at": "Kendall Square, Cambridge",
+   "category": "bio",
+   "lat": 42.3629,
+   "lon": -71.0862,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "ElevateBio",
+   "token": "elevatebio",
+   "at": "Waltham",
+   "category": "bio",
+   "lat": 42.3765,
+   "lon": -71.2356,
+   "town": "Waltham, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Strand Therapeutics",
+   "token": "strandtherapeutics",
+   "at": "Boston",
+   "category": "bio",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Kymera Therapeutics",
+   "token": "kymeratherapeutics",
+   "at": "Watertown",
+   "category": "bio",
+   "lat": 42.3658,
+   "lon": -71.1826,
+   "town": "Watertown, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "LabCentral",
+   "token": "labcentral",
+   "at": "LabCentral",
+   "category": "bio",
+   "lat": 42.363,
+   "lon": -71.0948,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Ashby",
+   "name": "Asimov",
+   "token": "asimov",
+   "at": "Boston",
+   "category": "bio",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Berklee",
+   "host": "berklee.wd1.myworkdayjobs.com",
+   "tenant": "berklee",
+   "site": "berkleecareers",
+   "at": "Berklee",
+   "category": "other",
+   "near": true,
+   "lat": 42.3463,
+   "lon": -71.0934,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Workday",
+   "name": "Emerson College",
+   "host": "emerson.wd5.myworkdayjobs.com",
+   "tenant": "emerson",
+   "site": "Emerson_College_Staff",
+   "at": "Emerson College",
+   "category": "other",
+   "near": true,
+   "lat": 42.3524,
+   "lon": -71.0657,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "ADP",
+   "name": "Museum of Fine Arts",
+   "cid": "32f45058-ce08-45f5-b35e-964951a170b1",
+   "ccid": "19000101_000001",
+   "at": "Museum of Fine Arts",
+   "category": "other",
+   "lat": 42.3391,
+   "lon": -71.0926,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Museum of Science",
+   "token": "themuseumofscience",
+   "at": "Museum of Science",
+   "category": "other",
+   "lat": 42.3677,
+   "lon": -71.0709,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "LinkedPages",
+   "name": "Boston Chinatown Neighborhood Center",
+   "page": "https://bcnc.betterteam.com/",
+   "links": "/[a-z0-9]+-[a-z0-9-]+",
+   "employer": "Boston Chinatown Neighborhood Center",
+   "at": "Chinatown, Boston",
+   "category": "other",
+   "lat": 42.3505,
+   "lon": -71.0605,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "LinkedPages",
+   "name": "Massachusetts Nonprofit Network",
+   "page": "https://app.massnonprofitnet.org/jobs",
+   "links": "/jobs/[^\\\"?]+",
+   "category": "other",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Lever",
+   "name": "Commonwealth Fusion Systems",
+   "token": "cfsenergy",
+   "at": "Somerville",
+   "category": "other",
+   "lat": 42.3876,
+   "lon": -71.0995,
+   "town": "Somerville, MA"
+  },
+  {
+   "reader": "Ashby",
+   "name": "Form Energy",
+   "token": "formenergy",
+   "at": "Somerville",
+   "category": "other",
+   "lat": 42.3876,
+   "lon": -71.0995,
+   "town": "Somerville, MA"
+  },
+  {
+   "reader": "Ashby",
+   "name": "WHOOP",
+   "token": "whoop",
+   "at": "Fenway, Boston",
+   "category": "other",
+   "lat": 42.3465,
+   "lon": -71.098,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Ashby",
+   "name": "Suno",
+   "token": "suno",
+   "at": "Cambridge",
+   "category": "other",
+   "lat": 42.369,
+   "lon": -71.108,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Formlabs",
+   "token": "formlabs",
+   "at": "Somerville",
+   "category": "other",
+   "lat": 42.3876,
+   "lon": -71.0995,
+   "town": "Somerville, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Toast",
+   "token": "toast",
+   "at": "Boston",
+   "category": "other",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "HubSpot",
+   "token": "hubspotjobs",
+   "at": "Cambridge",
+   "category": "other",
+   "lat": 42.369,
+   "lon": -71.108,
+   "town": "Cambridge, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "Klaviyo",
+   "token": "klaviyo",
+   "at": "Boston",
+   "category": "other",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Greenhouse",
+   "name": "SimpliSafe",
+   "token": "simplisafe",
+   "at": "Boston",
+   "category": "other",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "BostonChefs",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "CulinaryAgents",
+   "city": "Boston, MA",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Poached",
+   "city": "boston-ma",
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  },
+  {
+   "reader": "Jibe",
+   "name": "The Cheesecake Factory",
+   "host": "www.cakecareers.com",
+   "query": "&location=Cambridge%2C%20MA&stretch=10&stretchUnit=MILES",
+   "category": "server",
+   "keep_employer": false,
+   "lat": 42.3555,
+   "lon": -71.064,
+   "town": "Boston, MA"
+  }
+ ]
+}
