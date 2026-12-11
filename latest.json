@@ -1,10 +1,10 @@
 {
- "version": "0.3.1",
- "notes": "Settings shows whether your email is connected, with a Check now button; Claude's options wait until Claude is set up; More boards lists only sites Job Finder doesn't check; and two fixes for adding employers.",
+ "version": "0.3.2",
+ "notes": "A splash screen with a progress bar while Job Finder opens, instead of a blank window.",
  "setup": {
-  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.3.1/Job-Finder-Setup-0.3.1.exe",
-  "sha256": "4bed62716f803c099cb2666c7f97ec888f9b05c43b56f59ee7f9213cb7948114",
-  "bytes": 14560265
+  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.3.2/Job-Finder-Setup-0.3.2.exe",
+  "sha256": "25576ac60762ec140ada232b1938daf92a99a8db1e6b0d76a4caa36ecd00e27e",
+  "bytes": 14565121
  },
  "catalog": {
   "version": "2026-12-10",
