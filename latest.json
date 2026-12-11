@@ -1,10 +1,10 @@
 {
- "version": "0.1.0",
- "notes": "",
+ "version": "0.2.0",
+ "notes": "Profiles for more than one person, a résumé for each list, Word and PDF copies of your files, undo and redo, and a choice of when to check for jobs.",
  "setup": {
-  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.1.0/Job-Finder-Setup-0.1.0.exe",
-  "sha256": "92a1c1a3b457eecb6716c17160ce712c67159830f2bc43398b1a1110a4c7c8aa",
-  "bytes": 14536242
+  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.2.0/Job-Finder-Setup-0.2.0.exe",
+  "sha256": "5c20f863a1c707ee27cd28988d9990649cb97509220e7dd236888a6527e2d4cd",
+  "bytes": 14551247
  },
  "catalog": {
   "version": "2026-12-10",
