@@ -1,10 +1,10 @@
 {
- "version": "0.2.0",
- "notes": "Profiles for more than one person, a résumé for each list, Word and PDF copies of your files, undo and redo, and a choice of when to check for jobs.",
+ "version": "0.3.0",
+ "notes": "Filters in a side panel, commutes for every way you get to work, answers and references on My profile, and a list of skills your jobs often ask for.",
  "setup": {
-  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.2.0/Job-Finder-Setup-0.2.0.exe",
-  "sha256": "5c20f863a1c707ee27cd28988d9990649cb97509220e7dd236888a6527e2d4cd",
-  "bytes": 14551247
+  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.3.0/Job-Finder-Setup-0.3.0.exe",
+  "sha256": "00460b82986ae462ac029e8005580e06e687dea3426776945166fcce69e10662",
+  "bytes": 14563302
  },
  "catalog": {
   "version": "2026-12-10",
