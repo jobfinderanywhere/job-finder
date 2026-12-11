@@ -1,10 +1,10 @@
 {
- "version": "0.3.0",
- "notes": "Filters in a side panel, commutes for every way you get to work, answers and references on My profile, and a list of skills your jobs often ask for.",
+ "version": "0.3.1",
+ "notes": "Settings shows whether your email is connected, with a Check now button; Claude's options wait until Claude is set up; More boards lists only sites Job Finder doesn't check; and two fixes for adding employers.",
  "setup": {
-  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.3.0/Job-Finder-Setup-0.3.0.exe",
-  "sha256": "00460b82986ae462ac029e8005580e06e687dea3426776945166fcce69e10662",
-  "bytes": 14563302
+  "url": "https://github.com/jobfinderanywhere/job-finder/releases/download/v0.3.1/Job-Finder-Setup-0.3.1.exe",
+  "sha256": "4bed62716f803c099cb2666c7f97ec888f9b05c43b56f59ee7f9213cb7948114",
+  "bytes": 14560265
  },
  "catalog": {
   "version": "2026-12-10",
